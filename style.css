@@ -1,0 +1,127 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url(assets/images/background.png);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    backdrop-filter: saturate(200%) blur(10px);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh;
+    overflow-y: auto;
+    padding: 50px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+        display: grid;
+    grid-template-columns: repeat(4, 250px);
+    gap: 1rem;
+    flex-wrap: wrap;
+    box-sizing: border-box;
+    min-width: 100%;
+    justify-content: center;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 250px;
+    height: 300px;
+    padding: 20px;
+    border-radius: 0.5rem; 
+    background: rgba(20, 20, 20, 0.75);
+    backdrop-filter: blur(16px) saturate(140%);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    transition: .3s ease;
+}
+
+.box:hover {
+    transform: scale(1.07);
+}
+
+.icon {
+    aspect-ratio: 1;
+    width: 120px;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    object-fit: cover;
+    object-position: center;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.box h2 {
+    margin-bottom: 8px;
+    color: #ffffff;
+}
+
+.owner {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.download-btn {
+    width: 80%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(70, 98, 255, 0.795);
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.download-btn:hover {
+    transform: scale(1.03);
+}
+
+.not-ai-my-thugs {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    z-index: 99999;
+    opacity: 0.6;
+    font-size: 11px;
+    font-weight: 800;
+    color: black;
+    pointer-events: none;
+}
+
+
+#more-btn {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    padding: 12px 20px;
+    border: none;
+    border-radius: 10px;
+
+    background: rgba(10, 10, 10, 0.8);
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+
+    cursor: pointer;
+    transition: .25s;
+}
+
+#more-btn:hover {
+    transform: translateX(-50%) scale(1.05);
+}
+
+.hidden {
+    display: none;
+}
